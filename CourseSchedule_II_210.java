@@ -1,4 +1,9 @@
-List<List<Integer>> graph = new ArrayList<>();
+import java.util.*;
+
+class Solution {
+    public int[] findOrder(int numCourses, int[][] prerequisites) {
+
+        List<List<Integer>> graph = new ArrayList<>();
         int[] indegree = new int[numCourses];
 
         // Create graph
