@@ -8,5 +8,7 @@ class Solution {
             }
             n--;
         }
+
+        return nums[0];
     }
 }
